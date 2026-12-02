@@ -1,0 +1,56 @@
+{
+  "item": {
+    "id": "com.xunrix.chronogrovex",
+    "restype": "quick_app",
+    "name": "光阴有树",
+    "description": "「光阴有树」是一款基于 Xiaomi Vela 开发的腕上专注管理工具，将专注计时、番茄钟与趣味植物养成相结合，让时间管理变得更加轻松有趣。\n通过完成专注任务获取「光阴币」，用于种植植物、浇水施肥及购买道具，在提升专注效率的同时，见证属于自己的小花园逐渐成长。\nQQ交流群758279876；",
+    "preview": [
+      "media/光阴有树：种下专注，收获森林_upscayl_1x_digital-art-4x.webp",
+      "media/光阴有树-植物种植页 (1).png",
+      "media/光阴有树-专注页 (1).png"
+    ],
+    "icon": "media/logo.png",
+    "cover": "media/光阴有树专注花园插画_upscayl_1x_digital-art-4x.webp",
+    "author": [
+      {
+        "name": "ycfeller",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "官网地址",
+      "url": "https://wear.xunrix.com/",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.xunrix.chronogrovex.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.xunrix.chronogrovex.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.xunrix.chronogrovex.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.xunrix.chronogrovex.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.xunrix.chronogrovex.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
