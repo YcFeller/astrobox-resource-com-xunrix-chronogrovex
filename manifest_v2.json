@@ -27,29 +27,59 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.xunrix.chronogrovex.release.1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/com.xunrix.chronogrovex.release.1.0.1.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "修复时间选择问题"
+        }
+      ]
     },
     "xmrw5xring": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.xunrix.chronogrovex.release.1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/com.xunrix.chronogrovex.release.1.0.1.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "修复时间选择问题"
+        }
+      ]
     },
     "xmrw6": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.xunrix.chronogrovex.release.1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/com.xunrix.chronogrovex.release.1.0.1.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "修复时间选择问题"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.xunrix.chronogrovex.release.1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/com.xunrix.chronogrovex.release.1.0.1.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "修复时间选择问题"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.xunrix.chronogrovex.release.1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/com.xunrix.chronogrovex.release.1.0.1.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "修复时间选择问题"
+        }
+      ]
     }
   },
   "ext": {}
